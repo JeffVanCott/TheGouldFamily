@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Fishing Trip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="hud">
+      <div>
+        <p class="eyebrow">Family Fishing Trip</p>
+        <h1>Cast the line and see what bites.</h1>
+      </div>
+      <div class="scoreboard">
+        <div class="score-card">
+          <span class="score-label">Fish Caught</span>
+          <strong id="fish-count">0</strong>
+        </div>
+        <div class="score-card">
+          <span class="score-label">Casts</span>
+          <strong id="cast-count">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene-wrap">
+      <div class="sky">
+        <div class="sun"></div>
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="bird hidden" id="bird">
+          <span class="wing wing-left"></span>
+          <span class="wing wing-right"></span>
+          <span class="bird-body"></span>
+        </div>
+      </div>
+
+      <div class="scene">
+        <div class="water">
+          <div class="ripple ripple-a"></div>
+          <div class="ripple ripple-b"></div>
+          <div class="fish-shadow fish-shadow-a"></div>
+          <div class="fish-shadow fish-shadow-b"></div>
+          <div class="orca hidden" id="orca">
+            <span class="orca-fin"></span>
+            <span class="orca-eye-patch"></span>
+            <span class="orca-tail"></span>
+          </div>
+        </div>
+
+        <div class="boat">
+          <div class="boat-rim"></div>
+          <div class="family">
+            <div class="character man">
+              <div class="hair"></div>
+              <div class="ear left-ear"></div>
+              <div class="ear right-ear"></div>
+              <div class="head"></div>
+              <div class="face">
+                <span class="brow left-brow"></span>
+                <span class="brow right-brow"></span>
+                <span class="eye left-eye"><span class="pupil"></span></span>
+                <span class="eye right-eye"><span class="pupil"></span></span>
+                <span class="nose"></span>
+                <span class="smile"></span>
+                <span class="cheek left-cheek"></span>
+                <span class="cheek right-cheek"></span>
+              </div>
+              <div class="body"></div>
+              <div class="leg left-leg"></div>
+              <div class="leg right-leg"></div>
+              <div class="arm cast-arm"></div>
+              <div class="arm reel-arm"></div>
+              <div class="speech-bubble speech-man hidden" id="man-bubble"></div>
+              <div class="rod">
+                <div class="line" id="fishing-line"></div>
+                <div class="hook" id="hook"></div>
+              </div>
+            </div>
+
+            <div class="character wife">
+              <div class="hair"></div>
+              <div class="ear left-ear"></div>
+              <div class="ear right-ear"></div>
+              <div class="head"></div>
+              <div class="face">
+                <span class="brow left-brow"></span>
+                <span class="brow right-brow"></span>
+                <span class="eye left-eye"><span class="pupil"></span></span>
+                <span class="eye right-eye"><span class="pupil"></span></span>
+                <span class="nose"></span>
+                <span class="smile"></span>
+                <span class="cheek left-cheek"></span>
+                <span class="cheek right-cheek"></span>
+              </div>
+              <div class="body"></div>
+              <div class="leg left-leg"></div>
+              <div class="leg right-leg"></div>
+              <div class="arm wave-arm"></div>
+              <div class="arm rest-arm"></div>
+              <div class="speech-bubble hidden" id="cookie-bubble">Cookie!</div>
+            </div>
+
+            <div class="character son">
+              <div class="hair"></div>
+              <div class="ear left-ear"></div>
+              <div class="ear right-ear"></div>
+              <div class="head"></div>
+              <div class="face">
+                <span class="brow left-brow"></span>
+                <span class="brow right-brow"></span>
+                <span class="eye left-eye"><span class="pupil"></span></span>
+                <span class="eye right-eye"><span class="pupil"></span></span>
+                <span class="nose"></span>
+                <span class="smile"></span>
+                <span class="cheek left-cheek"></span>
+                <span class="cheek right-cheek"></span>
+              </div>
+              <div class="body"></div>
+              <div class="leg left-leg"></div>
+              <div class="leg right-leg"></div>
+              <div class="arm cheer-arm"></div>
+              <div class="arm side-arm"></div>
+              <div class="speech-bubble speech-son hidden" id="son-bubble"></div>
+            </div>
+            <div class="lab-dog hidden" id="lab-dog">
+              <div class="dog-tail"></div>
+              <div class="dog-body"></div>
+              <div class="dog-leg front-leg"></div>
+              <div class="dog-leg back-leg"></div>
+              <div class="dog-head">
+                <div class="dog-ear"></div>
+                <div class="dog-eye"></div>
+                <div class="dog-nose"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="splash hidden" id="splash"></div>
+        <div class="catch-pop hidden" id="catch-pop">Fish on!</div>
+        <div class="caught-fish hidden" id="caught-fish">
+          <span class="fish-eye"></span>
+          <span class="fish-fin top-fin"></span>
+          <span class="fish-fin side-fin"></span>
+          <span class="fish-tail"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="cast-button" type="button">Cast Fishing Pole</button>
+      <p id="message">The family is ready for a relaxing day on the lake.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
